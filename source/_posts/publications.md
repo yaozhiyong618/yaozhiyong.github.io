@@ -161,4 +161,18 @@ cover: https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=1200&auto=
 * 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/publications/Providers%20competition_20260921.pdf)
 
 ---
+
+## 24. 《Upstream Collusion with Downstream Compensation》
+* **分类 | Category**：学术论文 (Publications) · Dingwei Gu, Zhiyong Yao, Bingyong Zheng
+* **摘要 | Abstract**：研究需要向下游企业支付补偿以规避反垄断诉讼的上游合谋问题，发现卡特尔发生率与上游市场集中度呈非单调的倒 U 型关系；尽管下游补偿减轻了上游合谋对社会福利与消费者剩余的损害，但适度补偿反而可能促进上游合谋的达成。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/publications/Upstream_Collusion_20231206.pdf)
+
+---
+
+## 25. 《算法合谋及其规制：研究现状与展望》
+* **分类 | Category**：学术论文 (Publications) · 方毅博、姚志勇、伏啸
+* **摘要 | Abstract**：归纳算法定价与算法合谋领域的最新研究成果，系统探讨显性与隐性算法合谋的实现机制、自学习算法达成超竞争价格的条件及其竞争效应，并结合实证研究与执法案例提出提升算法透明度、规范数据收集与智慧监管等反垄断规制路径。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/publications/%E7%AE%97%E6%B3%95%E5%90%88%E8%B0%8B0228%281%29.pdf)
+
+---
 > 💡 **提示 | Note**：以上论文均提供完整版 PDF 下载。如果您在阅读过程有任何交流与建议，欢迎通过个人邮箱 [yzy@fudan.edu.cn](mailto:yzy@fudan.edu.cn) 联系。
