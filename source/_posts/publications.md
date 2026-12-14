@@ -140,4 +140,25 @@ cover: https://images.unsplash.com/photo-1457369804613-52c61a468e7d?w=1200&auto=
 * 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/publications/%E4%BC%81%E4%B8%9A%E7%90%86%E8%AE%BA.pdf)
 
 ---
+
+## 21. 《Pooled vs. Siloed Data Pricing Algorithm Design: When Restricting Cross-Firm Data Pooling Lowers Welfare》
+* **分类 | Category**：学术论文 (Publications) · Yibo Fang, Dingwei Gu, Zhiyong Yao
+* **摘要 | Abstract**：构建第三方定价算法提供者利用企业噪声数据为差异化竞争企业设计算法的理论模型，对比跨企业数据汇集（Pooled）与数据隔离（Siloed）机制，证明当边际成本凸性足够高时，反垄断监管限制跨企业数据汇集反而可能降低消费者剩余与社会总福利。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/publications/Algorithm_design.pdf)
+
+---
+
+## 22. 《Personalized or Uniform? The Strategic Design of Outsourced Pricing Algorithms》
+* **分类 | Category**：学术论文 (Publications) · Yibo Fang, Dingwei Gu, Zhiyong Yao
+* **摘要 | Abstract**：研究垄断定价算法提供者面对成本差异化且面临需求波动的竞争企业时，在个性化（Personalized）与统一化（Uniform）算法设计之间的策略权衡，揭示统一化设计作为承诺机制如何提高采纳企业利润、强化基于需求的价格歧视并影响消费者福利。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/publications/Personalization_vs__Uniform.pdf)
+
+---
+
+## 23. 《Competition in the Design of Pricing Algorithms》
+* **分类 | Category**：学术论文 (Publications) · Yibo Fang, Dingwei Gu, Zhiyong Yao
+* **摘要 | Abstract**：分析多家第三方定价算法提供者竞争下游企业客户时的算法设计均衡与福利效应，表明提供者竞争虽降低了算法对共同需求冲击的敏感度，但也会为缓和收费竞争而扩大基础定价分化，在特定条件下反而可能降低社会总福利。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/publications/Providers%20competition_20260921.pdf)
+
+---
 > 💡 **提示 | Note**：以上论文均提供完整版 PDF 下载。如果您在阅读过程有任何交流与建议，欢迎通过个人邮箱 [yzy@fudan.edu.cn](mailto:yzy@fudan.edu.cn) 联系。
