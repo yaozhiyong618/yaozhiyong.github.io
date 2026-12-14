@@ -79,4 +79,32 @@ cover: https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=1200&auto=
 
 ---
 
+# 10. 《人工智能经济学》 (*Economics of Artificial Intelligence*)
+* **主题 | Topic**：人工智能经济学、算力产业链、劳动力市场与 AI 治理
+* **摘要 | Abstract**：系统构建人工智能经济学的理论与分析框架，涵盖规模定律、预测与决策权配置、算力垂直链条与云市场、机器学习竞争、AI 与劳动力市场及宏观增长、基础模型产业组织与开源封闭博弈、AI 竞争政策及全球治理等核心议题。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/books/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%BB%8F%E6%B5%8E%E5%AD%A6-%E5%AE%8C%E6%95%B4%E4%B9%A6%E7%A8%BF.pdf)
+
+---
+
+# 11. 《数字经济学》 (*Digital Economics*)
+* **主题 | Topic**：数字经济、平台竞争、数据要素与数字反垄断
+* **摘要 | Abstract**：以形式化模型系统阐述数字经济的运行机制，围绕成本结构、市场结构与信息数据三大主题，深入分析零边际成本、网络效应、双边平台、数据要素与隐私监管、算法定价、数字反垄断、数字货币以及中国数字经济发展等前沿问题。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/books/%E6%95%B0%E5%AD%97%E7%BB%8F%E6%B5%8E%E5%AD%A6.pdf)
+
+---
+
+# 12. 《创新经济学：激励、制度与增长》 (*Economics of Innovation: Incentives, Institutions, and Growth*)
+* **主题 | Topic**：技术创新、专利制度、内生增长与创新组织
+* **摘要 | Abstract**：对标产业组织理论经典范式，系统分析创新的激励机制、制度设计与长期增长逻辑，涵盖独占性与阿罗信息悖论、在位者与进入者竞争、研发竞赛、最优专利设计与累积创新、企业内创新与创新融资、内生增长、通用目的技术及中国创新追赶与前沿竞赛。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/books/%E5%88%9B%E6%96%B0%E7%BB%8F%E6%B5%8E%E5%AD%A6%EF%BC%88%E5%AE%8C%E6%95%B4%E4%B9%A6%E7%A8%BF%EF%BC%89.pdf)
+
+---
+
+# 13. 《企业理论》 (*Theory of the Firm*)
+* **主题 | Topic**：现代企业理论、契约经济学、公司治理与组织结构
+* **摘要 | Abstract**：全面梳理并系统推导现代企业理论的核心框架与演进脉络，涵盖新古典范式批判、交易成本经济学、产权理论（GHM 模型）、完全契约委托—代理理论、不完全契约理论、企业能力与企业家理论、企业边界、公司治理、内部组织结构及演化视角下的企业理论。
+* 📥 **全文下载 | Download**：[📄 在线阅读与下载 PDF 全文 (Read & Download PDF)](/yaozhiyong.github.io/pdf/books/%E4%BC%81%E4%B8%9A%E7%90%86%E8%AE%BA.pdf)
+
+---
+
 > 💡 **提示 | Note**：以上专著均提供完整版 PDF 下载。如果您在阅读过程有任何交流与建议，欢迎通过个人邮箱 [yzy@fudan.edu.cn](mailto:yzy@fudan.edu.cn) 联系。
